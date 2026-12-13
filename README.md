@@ -27,7 +27,6 @@ I'm particularly interested in **Artificial Intelligence and Machine Learning**,
 
 I enjoy exploring new technologies, building things, and continuously growing as a developer.
 
-
 <br>
 
 ### Technologies
